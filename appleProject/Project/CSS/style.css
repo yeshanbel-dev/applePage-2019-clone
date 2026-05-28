@@ -1,0 +1,305 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: 'Montserrat', sans-serif;
+}
+header{
+    background-color: black;
+}
+.learn-more a:hover{
+   color: rgb(0, 0, 0);
+}
+a img{
+    width: 20px;
+    height: 25px;
+}
+.ul-wrapper ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 75px;
+    padding-block: 10px;
+}
+.ul-wrapper ul a{
+    color: #c0b7b7;
+    text-decoration: none;
+    font-size: 1rem; 
+    }
+    .ul-wrapper ul a:hover{
+        color: #757171;
+    }
+.internal-wrapper{
+    width: 980px;
+    margin-inline: auto;
+}
+
+/* main css start here! */
+
+.section-1{
+background-color: #fafafa;
+text-align: center;
+padding-top: 20px;
+}
+.macbook-pro{
+    font-size: 56px;
+    font-weight: 700;
+}
+.The-brightest{
+    font-size: 40px;
+}
+.learn-more ul {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    list-style: none;
+    margin-block: 10px;
+    
+}
+.learn-more ul li a{
+    color: #06c;
+    text-decoration: none;
+    font-size: 20px;
+}
+    .learn-more li a:after {
+    font-family: "FontAwesome";
+    font-weight: 900;
+    content: "\f105";
+    padding-left: 10px;}
+
+.same-class{
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    height: 580px;
+}
+
+    /* section-2 styling start here */
+.section-2{
+    background-image: url('../img folder/home/iphone11-pro-bg.jpg');
+}
+.iphone-11{
+    font-size: 56px;
+    font-weight: 600;
+    color: white ;
+    padding-top: 60px;
+}
+.pro-cameras{
+    font-size:26px ;
+    padding: 10px 0;
+    color: aliceblue;
+}
+.From-section-2{
+    color: #86868b;
+    font-size: 17px;
+}
+/* section 3 start here */
+.section-3{
+    background-image: url('../img folder/home/iphone11-bg.jpg');
+}
+.iphone-order-2{
+    color: black;
+}
+.right-amount{
+    color: black;
+}
+/* .section-4$5 styling start here */
+.section-wrapper-1{
+    display: flex;
+    margin-block: 1%;
+    justify-content: space-evenly;
+}
+.section-4{
+    background-image: url('../img folder/home/watch-series-5.jpg');
+    width: 48.5%;
+    margin: 1% o.5% 0% 1%;
+    padding-top: 54px;
+}
+.max-width{
+    max-width: 430px;
+    margin-inline: auto;
+    padding-block: 20px;
+    font-size: 20px;
+}
+.section-5{
+    background-image: url('../img folder/home/apple-card.jpg');
+    width: 48.5%;
+    margin: 1% o.5% 0% 1%;
+    padding-top: 54px;
+}
+.section-6{
+    background-image: url('../img folder/home/apple-tv-background.jpg');
+    width: 48.5%;
+    height: 630px;
+}
+.apple-tv-logo{
+    padding: 54px 0 160px;
+}
+.servant-logo{
+    padding-bottom: 200px;
+}
+.section-6 a{
+    text-decoration: none;
+    font-size: 17px;
+    
+}
+.section-6 a::after{
+font-weight: 700;
+font-family: "FontAwesome";
+content: "\f144";
+padding-left: 15px;
+}
+.section-7{
+    background-image: url('../img folder/home/air-pods.jpg');
+    background-position:bottom ;
+    background-size: initial ;
+    background-color: black;
+    width: 48.5%;
+    height: 630px;
+}
+.AirPods{
+    font-size: 40px;
+    font-weight: 700;
+}
+.magic{
+    font-size: 20px;
+}
+.section-wrapper-2{
+    display: flex;
+    justify-content: space-evenly;
+    margin-block: 1%;
+    
+}
+.div{
+    padding-bottom: 50px;
+}
+
+.section-wrapper-3{
+    display: flex;
+    justify-content: space-evenly;
+    margin-block: 1%;
+}
+.section-8{
+    background-image: url('../img folder/home/macbook-pro.jpg');
+    background-size: initial;
+    background-position: bottom;
+    height: 580px;
+    background-color: #fafafa;
+    width: 48.5%;
+    padding-top: 54px;
+}
+#macbook{
+    font-size: 40px;
+    font-weight: 700;
+}
+#The-brightest{
+    font-size: 20px;
+    padding-block: 5px;
+}
+.section-9{
+    padding-top: 54px;
+    height: 580px;
+    width: 48.5%;
+    background-image: url('../img folder/home/new-ipad.jpg');
+}
+/* footerstyiling starts here */
+
+footer{
+    margin: -1%;
+    color: #86868b;
+    font-size: 13px;
+    background-color: #f5f5f7;
+}
+.footer-content-wrapper{
+    max-width: 980px;
+    margin-inline: auto;
+}
+.paragraph-wrapper{
+    border-bottom: 1.5px solid #d2d2d7;
+    padding: 17px 0 20px;
+}
+.F-style{
+    text-decoration: none;
+    color: #515154;
+}
+.footer-link-container{
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+h3{
+    color: oklch(0% 0 0 / 0.781);
+    font-size: 12px;
+}
+footer ul {
+    padding-block: 5px;
+    list-style: none;
+}
+.footer-link-container a{
+    font-size: 12px;
+    color: #515154;
+    text-decoration: none;
+}
+.footer-link-container ul li{
+padding-bottom: 5px;
+}
+footer a:hover{
+    text-decoration: underline;
+}
+.h3-style{
+    margin-top: 15px;
+}
+.hr{
+    margin: 10px 0 20px;
+}
+.copyright-wrapper{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 40px;
+}
+.Privacy-policy ul {
+    margin-top: -1%;
+    display: flex;
+    gap: 10px;
+}
+.Privacy-policy ul a{
+    
+    font-size: 12px;
+    text-decoration: none;
+    padding-right: 5px;
+    color: #69696d ;
+    border-right: 1px solid #d1d1d8;
+}
+.Privacy-policy ul a:hover{
+    text-decoration: underline;
+}
+.Site{
+    border-right: none !important;
+}
+.copyright{
+    color: #2b2828;
+}
+.more-ways-wrapper{
+    color: #2b2828;
+}
+.country-flag{
+    display: flex;
+    gap: 5px;
+        color: #2b2828;
+}
+
+
+
+
+
+
+
+
+
+body {
+    -webkit-user-select: none; /* ለ Chrome እና Safari */
+    -ms-user-select: none;     /* ለ Internet Explorer */
+    user-select: none;         /* መደበኛ ዘይቤ */
+}
