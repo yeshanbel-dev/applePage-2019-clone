@@ -1,7 +1,6 @@
 # Apple (2019) Homepage Clone
 
-This project marks a significant milestone in my self-taught development journey. Although I initially built this in 2025, it stayed in my
-local files until today.Publishing this to GitHub is a reminder of where I started and a celebration of my commitment to growth.
+"This project marks a significant milestone in my self-taught development journey. Although I initially built this in late 2025, it stayed in my local files until today. Publishing this to GitHub is a reminder of where I started and a celebration of my commitment to growth.
 
 ## 🚀 About This Project
 As a beginner, building this Apple homepage clone was a challenging yet rewarding experience. 
